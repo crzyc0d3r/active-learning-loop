@@ -1,4 +1,4 @@
-# active-learning-loop
+# Active learning with a small labeling budget
 
 Build a supervised model when you have (almost) no labeled data.
 
@@ -36,18 +36,7 @@ full-pool upper bound rather than reporting a single number.
 
 ## How the loop fits together
 
-```mermaid
-flowchart TD
-    A[Unlabeled pool] -->|random seed| B[Labeled set]
-    B --> C[Train probabilistic model]
-    C --> D[Predict on remaining pool]
-    D --> E{Query strategy}
-    E -->|lowest-confidence batch| F[Oracle labels them]
-    F --> B
-    D -->|"confidence >= floor<br/>(cooperative variant)"| G[Pseudo-labels]
-    G --> C
-    C --> H[Evaluate on held-out test set]
-```
+![Active learning with a small labeling budget workflow from Unlabeled pool to Evaluate on held-out test set](docs/architecture.svg)
 
 ## Run it
 
