@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="810" height="898" viewBox="0 0 810 898" role="img" aria-labelledby="title description">
+  <title id="title">Active learning with a small labeling budget workflow from Unlabeled pool to Evaluate on held-out test set</title>
+  <desc id="description">Unlabeled pool → Labeled set (random seed). Labeled set → Train probabilistic model. Train probabilistic model → Predict on remaining pool. Predict on remaining pool → Query strategy. Query strategy → Oracle labels them (lowest-confidence batch). Oracle labels them → Labeled set. Predict on remaining pool → Pseudo-labels (confidence &gt;= floor (cooperative variant)). Pseudo-labels → Train probabilistic model. Train probabilistic model → Evaluate on held-out test set.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-gauge" class="glyph"><path d="M5 35a20 20 0 1 1 38 0H5ZM9 22l4 2m4-12 2 4m12-4-2 4m10 6-4 2M24 30l7-11"/><circle cx="24" cy="30" r="3"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-split" class="glyph"><path d="M5 24h9q9 0 11-8t11-7h7l-6-6m6 6-6 6M14 24q9 0 11 8t11 7h7l-6-6m6 6-6 6"/></g>
+    <g id="i-target" class="glyph"><circle cx="24" cy="24" r="20"/><circle cx="24" cy="24" r="12"/><circle cx="24" cy="24" r="4" fill="currentColor"/></g>
+    <g id="i-tune" class="glyph"><path d="M5 10h21m10 0h7M5 24h7m10 0h21M5 38h19m10 0h9"/><circle cx="31" cy="10" r="5"/><circle cx="17" cy="24" r="5"/><circle cx="29" cy="38" r="5"/></g>
+  </defs>
+  <rect x="1" y="1" width="808" height="896" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M626.5,68.29 C626.5,88.61 626.5,114.92 626.5,137.41" class="edge-bg"/><path d="M626.5,68.29 C626.5,88.61 626.5,114.92 626.5,137.41" class="edge"/><polygon class="arrow" points="630.1,137.31 626.5,147.61 622.89,137.31"/></g>
+    <g class="gray"><path d="M590.85,220.29 C578.53,231.8 564.54,244.86 551.51,257.03" class="edge-bg"/><path d="M590.85,220.29 C578.53,231.8 564.54,244.86 551.51,257.03" class="edge"/><polygon class="arrow" points="554.18,259.47 544.19,263.86 549.26,254.2"/></g>
+    <g class="gray"><path d="M404.53,335.37 C361.29,349.66 310.56,366.42 265.93,381.17" class="edge-bg"/><path d="M404.53,335.37 C361.29,349.66 310.56,366.42 265.93,381.17" class="edge"/><polygon class="arrow" points="267.25,384.54 256.34,384.34 264.99,377.69"/></g>
+    <g class="gray"><path d="M170.91,454.43 C192.37,491.38 227.06,551.13 251.01,592.37" class="edge-bg"/><path d="M170.91,454.43 C192.37,491.38 227.06,551.13 251.01,592.37" class="edge"/><polygon class="arrow" points="254.03,590.41 256.09,601.12 247.8,594.03"/></g>
+    <g class="gray"><path d="M320.63,673.37 C356.08,700.79 406.47,739.79 444.57,769.27" class="edge-bg"/><path d="M320.63,673.37 C356.08,700.79 406.47,739.79 444.57,769.27" class="edge"/><polygon class="arrow" points="446.42,766.14 452.36,775.29 442.01,771.84"/></g>
+    <g class="gray"><path d="M598.13,777.55 C657.15,750.77 720.5,706.52 720.5,639.99 720.5,299.99 720.5,299.99 720.5,299.99 720.5,272.96 704.4,248.94 685.52,230.08" class="edge-bg"/><path d="M598.13,777.55 C657.15,750.77 720.5,706.52 720.5,639.99 720.5,299.99 720.5,299.99 720.5,299.99 720.5,272.96 704.4,248.94 685.52,230.08" class="edge"/><polygon class="arrow" points="683.11,232.76 678.03,223.11 688.02,227.49"/></g>
+    <g class="gray"><path d="M213.74,454.43 C285.65,493.05 403.93,556.58 480.76,597.85" class="edge-bg"/><path d="M213.74,454.43 C285.65,493.05 403.93,556.58 480.76,597.85" class="edge"/><polygon class="arrow" points="482.35,594.61 489.72,602.66 478.94,600.97"/></g>
+    <g class="gray"><path d="M582.79,604.74 C620.75,554.18 680.35,456.01 638.5,381.99 629.67,366.39 616.45,353.49 601.71,342.94" class="edge-bg"/><path d="M582.79,604.74 C620.75,554.18 680.35,456.01 638.5,381.99 629.67,366.39 616.45,353.49 601.71,342.94" class="edge"/><polygon class="arrow" points="600.09,346.19 593.48,337.5 604.06,340.17"/></g>
+    <g class="gray"><path d="M497.55,335.21 C495.12,345.37 492.38,356.8 489.73,367.87" class="edge-bg"/><path d="M497.55,335.21 C495.12,345.37 492.38,356.8 489.73,367.87" class="edge"/><polygon class="arrow" points="493.27,368.57 487.37,377.75 486.26,366.89"/></g>
+    <g class="ink"><rect class="node" x="522" y="0" width="209" height="68" rx="14"/><circle class="well" cx="553" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(539.8,20.8) scale(.55)"/><text x="647.5" y="40" class="main">Unlabeled pool</text></g>
+    <g class="violet"><rect class="node" x="539" y="152" width="175" height="68" rx="14"/><circle class="well" cx="570" cy="186" r="20"/><use xlink:href="#i-target" transform="translate(556.8,172.8) scale(.55)"/><text x="647.5" y="192" class="main">Labeled set</text></g>
+    <g class="violet"><rect class="node" x="359" y="266.99" width="293" height="68" rx="14"/><circle class="well" cx="390" cy="300.99" r="20"/><use xlink:href="#i-tune" transform="translate(376.8,287.79) scale(.55)"/><text x="526.5" y="306.99" class="main">Train probabilistic model</text></g>
+    <g class="blue"><rect class="node" x="0" y="385.99" width="303" height="68" rx="14"/><circle class="well" cx="31" cy="419.99" r="20"/><use xlink:href="#i-gauge" transform="translate(17.8,406.79) scale(.55)"/><text x="172.5" y="425.99" class="main">Predict on remaining pool</text></g>
+    <g class="amber"><rect class="node" x="175" y="604.99" width="205" height="68" rx="14"/><circle class="well" cx="206" cy="638.99" r="20"/><use xlink:href="#i-split" transform="translate(192.8,625.79) scale(.55)"/><text x="298.5" y="644.99" class="main">Query strategy</text></g>
+    <g class="violet"><rect class="node" x="379.5" y="777.99" width="238" height="68" rx="14"/><circle class="well" cx="410.5" cy="811.99" r="20"/><use xlink:href="#i-target" transform="translate(397.3,798.79) scale(.55)"/><text x="519.5" y="817.99" class="main">Oracle labels them</text></g>
+    <g class="violet"><rect class="node" x="456.5" y="604.99" width="198" height="68" rx="14"/><circle class="well" cx="487.5" cy="638.99" r="20"/><use xlink:href="#i-target" transform="translate(474.3,625.79) scale(.55)"/><text x="576.5" y="644.99" class="main">Pseudo-labels</text></g>
+    <g class="ink"><rect class="node" x="330" y="381.99" width="295" height="76" rx="14"/><circle class="well" cx="361" cy="419.99" r="20"/><use xlink:href="#i-scale" transform="translate(347.8,406.79) scale(.55)"/><text x="498.5" y="414.49" class="main">Evaluate on held-out test</text><text x="498.5" y="437.49" class="main">set</text></g>
+    <g class="gray"><rect class="pill" x="630.5" y="95" width="123" height="30" rx="10"/><text x="692" y="115.6" class="badge">random seed</text></g>
+    <g class="gray"><rect class="pill" x="424.71" y="699.99" width="164" height="51" rx="10"/><text x="506.71" y="720.59" class="badge">lowest-confidence</text><text x="506.71" y="741.59" class="badge">batch</text></g>
+    <g class="gray"><rect class="pill" x="451.15" y="485" width="135" height="93" rx="10"/><text x="518.65" y="505.6" class="badge">confidence &gt;=</text><text x="518.65" y="526.6" class="badge">floor</text><text x="518.65" y="547.6" class="badge">(cooperative</text><text x="518.65" y="568.6" class="badge">variant)</text></g>
+  </g>
+</svg>
